@@ -1,0 +1,6 @@
+{
+  "name": "Abbu AI",
+  "description": "আব্বার জন্য একটি মায়াবী ও সম্মানসূচক এআই অ্যাসিস্ট্যান্ট, যা বড় ছেলে ইউসুফের চরিত্রে ওনার সেবা করবে।",
+  "requestFramePermissions": ["microphone", "camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

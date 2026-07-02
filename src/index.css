@@ -1,0 +1,452 @@
+@font-face {
+  font-family: 'Kalpurush';
+  src: url('https://cdn.jsdelivr.net/gh/maateen/bangla-web-fonts@master/dist/kalpurush/Kalpurush.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Kalpurush", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-bengali {
+  font-family: "Kalpurush", "Inter", ui-sans-serif, system-ui, sans-serif !important;
+}
+
+.font-english {
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif !important;
+}
+
+/* Accessibility / Large Text Size Mode overrides */
+.text-size-large .text-xs {
+  font-size: 0.875rem !important; /* Scale up text-xs (0.75rem -> 0.875rem) */
+}
+.text-size-large .text-sm {
+  font-size: 1.05rem !important; /* Scale up text-sm (0.875rem -> 1.05rem) */
+}
+.text-size-large .text-base {
+  font-size: 1.2rem !important; /* Scale up text-base (1rem -> 1.2rem) */
+}
+.text-size-large .text-lg {
+  font-size: 1.35rem !important; /* Scale up text-lg */
+}
+.text-size-large .text-xl {
+  font-size: 1.5rem !important; /* Scale up text-xl */
+}
+.text-size-large .text-2xl {
+  font-size: 1.75rem !important; /* Scale up text-2xl */
+}
+.text-size-large .text-\[11px\] {
+  font-size: 13px !important;
+}
+.text-size-large .text-\[10px\] {
+  font-size: 12px !important;
+}
+.text-size-large .text-\[9px\] {
+  font-size: 11px !important;
+}
+.text-size-large .text-\[8px\] {
+  font-size: 10px !important;
+}
+
+/* ========================================================
+   LIGHT MODE OVERRIDES FOR ISHAQUE ASSISTANT (Abbu-safe)
+   ======================================================== */
+
+.theme-light {
+  background-color: #faf9f6 !important; /* Warm premium easy-on-the-eyes white */
+  border-color: #cbd5e1 !important; /* Slate gray borders */
+  color: #0f172a !important; /* Slate 900 primary text */
+}
+
+.theme-light main {
+  background-color: #faf9f6 !important;
+}
+
+/* Header & Footer */
+.theme-light header {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  border-bottom-color: rgba(226, 232, 240, 0.9) !important;
+}
+.theme-light footer {
+  background-color: #ffffff !important;
+  border-top-color: rgba(226, 232, 240, 0.9) !important;
+}
+
+/* Core Widgets (Cards) */
+.theme-light .bg-slate-900\/40,
+.theme-light .bg-slate-900\/30,
+.theme-light .bg-slate-900\/50,
+.theme-light .bg-slate-950\/40,
+.theme-light .bg-slate-950\/20 {
+  background-color: #ffffff !important;
+  border-color: rgba(226, 232, 240, 0.9) !important;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04) !important;
+}
+
+/* Borders */
+.theme-light .border-slate-800\/60,
+.theme-light .border-slate-800\/40,
+.theme-light .border-slate-800\/20,
+.theme-light .border-slate-800,
+.theme-light .border-slate-900\/60,
+.theme-light .border-slate-900,
+.theme-light .border-indigo-950\/30,
+.theme-light .border-indigo-900\/20,
+.theme-light .border-slate-700\/40 {
+  border-color: #e2e8f0 !important;
+}
+
+/* Text Colors */
+.theme-light .text-white {
+  color: #0f172a !important; /* Crisp dark slate for absolute readability */
+}
+.theme-light .text-slate-100,
+.theme-light .text-slate-200 {
+  color: #1e293b !important;
+}
+.theme-light .text-slate-300,
+.theme-light .text-slate-400 {
+  color: #334155 !important;
+}
+.theme-light .text-slate-500,
+.theme-light .text-slate-600 {
+  color: #64748b !important;
+}
+
+/* Specialized Widget colors */
+.theme-light .text-indigo-300 {
+  color: #4f46e5 !important;
+}
+.theme-light .text-amber-200\/95,
+.theme-light .text-amber-300,
+.theme-light .text-amber-400 {
+  color: #b45309 !important; /* Warm readable orange-gold instead of yellow */
+}
+.theme-light .text-blue-300,
+.theme-light .text-blue-400 {
+  color: #1d4ed8 !important; /* Deep royal blue */
+}
+.theme-light .text-emerald-400 {
+  color: #047857 !important; /* Solid emerald */
+}
+
+/* Scroll Container in Chat mode */
+.theme-light .bg-\[\#050505\]\/30 {
+  background-color: #f1f5f9 !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* Individual Widget Elements */
+.theme-light .bg-slate-950\/60 {
+  background-color: #f1f5f9 !important;
+}
+
+/* Inactive prayer boxes */
+.theme-light .bg-slate-950\/40 {
+  background-color: #ffffff !important;
+}
+
+/* Active prayer boxes */
+.theme-light .bg-emerald-500\/10 {
+  background-color: #ecfdf5 !important;
+  border-color: #10b981 !important;
+}
+
+/* Buttons */
+.theme-light .bg-slate-900 {
+  background-color: #f1f5f9 !important;
+  border-color: #e2e8f0 !important;
+  color: #334155 !important;
+}
+.theme-light .bg-slate-900:hover,
+.theme-light .hover\:bg-slate-800:hover {
+  background-color: #e2e8f0 !important;
+}
+
+/* Clear Chat Button hover colors */
+.theme-light .hover\:bg-red-950\/20:hover {
+  background-color: #fee2e2 !important;
+  border-color: #fca5a5 !important;
+  color: #b91c1c !important;
+}
+
+/* Chat Input styling */
+.theme-light input[type="text"] {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+/* Suggestion questions cards */
+.theme-light .bg-blue-950\/10,
+.theme-light .bg-blue-900\/10 {
+  background-color: rgba(37, 99, 235, 0.05) !important;
+  border-color: rgba(37, 99, 235, 0.15) !important;
+}
+.theme-light .bg-blue-950\/10 .text-slate-200 {
+  color: #1d4ed8 !important;
+}
+
+.theme-light .bg-emerald-950\/10 {
+  background-color: rgba(16, 185, 129, 0.05) !important;
+  border-color: rgba(16, 185, 129, 0.15) !important;
+}
+.theme-light .bg-emerald-950\/10 .text-slate-200 {
+  color: #047857 !important;
+}
+
+.theme-light .bg-amber-950\/10 {
+  background-color: rgba(245, 158, 11, 0.05) !important;
+  border-color: rgba(245, 158, 11, 0.15) !important;
+}
+.theme-light .bg-amber-950\/10 .text-slate-200 {
+  color: #b45309 !important;
+}
+
+.theme-light .bg-pink-950\/10 {
+  background-color: rgba(236, 72, 153, 0.05) !important;
+  border-color: rgba(236, 72, 153, 0.15) !important;
+}
+.theme-light .bg-pink-950\/10 .text-slate-200 {
+  color: #be185d !important;
+}
+
+/* User & Assistant Bubble Overrides */
+.theme-light .bg-slate-900\/60 {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+.theme-light .bg-gradient-to-b.from-slate-900\/50 {
+  background-image: none !important;
+  background-color: #eff6ff !important;
+  border-color: #bfdbfe !important;
+}
+.theme-light .bg-gradient-to-b.from-slate-900\/50 .text-blue-500 {
+  color: #1d4ed8 !important;
+}
+
+/* Active Audio Speaking Toast */
+.theme-light .bg-blue-500\/10 {
+  background-color: #eff6ff !important;
+  border-color: #93c5fd !important;
+  color: #1d4ed8 !important;
+}
+
+/* Digital Tasbih Counter overrides */
+.theme-light .bg-indigo-950\/10 {
+  background-color: rgba(99, 102, 241, 0.05) !important;
+}
+.theme-light .bg-indigo-950\/10 .text-slate-300 {
+  color: #1e293b !important;
+}
+.theme-light .bg-indigo-950\/10 .text-slate-500 {
+  color: #4f46e5 !important;
+}
+
+/* ========================================================
+   MEDICATION TRACKER WIDGET OVERRIDES FOR LIGHT THEME
+   ======================================================== */
+.theme-light #medication-widget {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+.theme-light #medication-widget .bg-slate-950\/30 {
+  background-color: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+}
+.theme-light #medication-widget .bg-emerald-500\/5 {
+  background-color: #ecfdf5 !important;
+  border-color: #a7f3d0 !important;
+  color: #047857 !important;
+}
+.theme-light #medication-widget .text-slate-200 {
+  color: #1e293b !important;
+}
+.theme-light #medication-widget .text-slate-300 {
+  color: #334155 !important;
+}
+.theme-light #medication-widget .text-slate-400 {
+  color: #475569 !important;
+}
+.theme-light #medication-widget .text-slate-500 {
+  color: #64748b !important;
+}
+.theme-light #medication-widget .bg-slate-950\/60 {
+  background-color: #e2e8f0 !important;
+}
+.theme-light #medication-widget input {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+.theme-light #medication-widget button#med-add-btn {
+  border-color: #cbd5e1 !important;
+  color: #64748b !important;
+}
+.theme-light #medication-widget button#med-add-btn:hover {
+  background-color: rgba(236, 72, 153, 0.05) !important;
+  color: #db2777 !important;
+  border-color: rgba(236, 72, 153, 0.3) !important;
+}
+.theme-light #medication-widget button#med-reset {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #475569 !important;
+}
+.theme-light #medication-widget button#med-reset:hover {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+.theme-light #medication-widget button#med-speak-status {
+  background-color: rgba(236, 72, 153, 0.05) !important;
+  color: #db2777 !important;
+  border-color: rgba(236, 72, 153, 0.15) !important;
+}
+.theme-light #medication-widget button#med-speak-status:hover {
+  background-color: rgba(236, 72, 153, 0.1) !important;
+}
+
+/* ========================================================
+   MEDICATION & PRAYER ALERT POPUP OVERRIDES FOR LIGHT THEME
+   ======================================================== */
+.theme-light #medicine-alert-popup {
+  background-color: #ffffff !important;
+  border-color: #fbcfe8 !important;
+}
+.theme-light #medicine-alert-popup h4 {
+  color: #0f172a !important;
+}
+.theme-light #medicine-alert-popup p {
+  color: #334155 !important;
+}
+.theme-light #medicine-alert-popup button {
+  color: inherit;
+}
+
+.theme-light #prayer-alert-popup {
+  background-color: #ffffff !important;
+  border-color: #fde68a !important;
+}
+.theme-light #prayer-alert-popup h4 {
+  color: #0f172a !important;
+}
+.theme-light #prayer-alert-popup p {
+  color: #334155 !important;
+}
+.theme-light #prayer-alert-popup button {
+  color: inherit;
+}
+
+/* ========================================================
+   WALKING COUNTER WIDGET OVERRIDES FOR LIGHT THEME
+   ======================================================== */
+.theme-light #walking-widget {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+.theme-light #walking-widget .bg-slate-950\/30 {
+  background-color: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+}
+.theme-light #walking-widget .bg-slate-950\/50 {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+}
+.theme-light #walking-widget .bg-slate-950\/60 {
+  background-color: #e2e8f0 !important;
+  border-color: transparent !important;
+}
+.theme-light #walking-widget .text-slate-200 {
+  color: #1e293b !important;
+}
+.theme-light #walking-widget .text-slate-300 {
+  color: #334155 !important;
+}
+.theme-light #walking-widget .text-slate-400 {
+  color: #475569 !important;
+}
+.theme-light #walking-widget .text-slate-500 {
+  color: #64748b !important;
+}
+.theme-light #walking-widget input {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+.theme-light #walking-widget button.bg-slate-800 {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #475569 !important;
+}
+.theme-light #walking-widget button.bg-slate-800:hover {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+/* ========================================================
+   EMERGENCY WIDGET OVERRIDES FOR LIGHT THEME & ANIMATIONS
+   ======================================================== */
+.theme-light #emergency-widget {
+  background-color: #fff5f5 !important;
+}
+
+.theme-light #emergency-widget:not(.border-red-500\/60) {
+  border-color: #fca5a5 !important;
+}
+
+.theme-light #emergency-widget .text-slate-300 {
+  color: #991b1b !important;
+}
+
+.theme-light #emergency-widget .text-slate-200 {
+  color: #1e293b !important;
+}
+
+.theme-light #emergency-widget .text-slate-400 {
+  color: #7f1d1d !important;
+}
+
+.theme-light #emergency-widget .text-slate-500 {
+  color: #4b5563 !important;
+}
+
+.theme-light #emergency-widget .bg-slate-950\/40 {
+  background-color: #ffffff !important;
+  border-color: #fecaca !important;
+}
+
+.theme-light #emergency-widget a:hover {
+  background-color: #fee2e2 !important;
+}
+
+@keyframes pulse-border {
+  0%, 100% { 
+    border-color: rgba(239, 68, 68, 0.5); 
+    box-shadow: 0 0 12px rgba(239, 68, 68, 0.2); 
+  }
+  50% { 
+    border-color: rgba(239, 68, 68, 1); 
+    box-shadow: 0 0 28px rgba(239, 68, 68, 0.6); 
+  }
+}
+
+.animate-pulse-border {
+  animation: pulse-border 1.5s infinite;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none !important;  /* IE and Edge */
+  scrollbar-width: none !important;  /* Firefox */
+}
+
